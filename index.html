@@ -286,12 +286,12 @@ textarea{resize:vertical;min-height:70px}
   <div id="add-to-tracker-panel" style="display:none" class="card">
     <div class="card-title">Add This Property to Tracker</div>
     <div class="form-row-2">
-      <div><label>Address</label><input type="text" id="at-address"></div>
-      <div><label>Price (£)</label><input type="number" id="at-price" oninput="updateAtSDLT()"></div>
+      <div><label for="at-address">Address</label><input type="text" id="at-address"></div>
+      <div><label for="at-price">Price (£)</label><input type="number" id="at-price" oninput="updateAtSDLT()"></div>
     </div>
     <div class="form-row-2">
-      <div><label>Bedrooms</label><input type="number" id="at-beds"></div>
-      <div><label>Listing URL</label><input type="url" id="at-url"></div>
+      <div><label for="at-beds">Bedrooms</label><input type="number" id="at-beds"></div>
+      <div><label for="at-url">Listing URL</label><input type="url" id="at-url"></div>
     </div>
     <div id="at-sdlt-preview"></div>
     <div style="margin-top:1rem"><button class="btn btn-primary" onclick="addFromParser()">Add to Property Tracker</button></div>
@@ -319,12 +319,12 @@ textarea{resize:vertical;min-height:70px}
   <div class="grid-2">
     <div class="card">
       <div class="card-title">Your Budget</div>
-      <div class="form-row"><label>First-time buyer?</label><select id="b-ftb" onchange="calcBudget()"><option value="1">Yes - first-time buyer</option><option value="0">No - previous owner</option></select></div>
-      <div class="form-row"><label>Deposit saved (£)</label><input type="number" id="b-deposit" placeholder="80000" oninput="calcBudget()"></div>
-      <div class="form-row"><label>Max property price (£)</label><input type="number" id="b-maxprice" placeholder="540000" oninput="calcBudget()"></div>
-      <div class="form-row"><label>Solicitor / conveyancing (£)</label><input type="number" id="b-solicitor" placeholder="2500" oninput="calcBudget()"></div>
-      <div class="form-row"><label>Survey budget (£)</label><input type="number" id="b-survey" placeholder="700" oninput="calcBudget()"></div>
-      <div class="form-row"><label>Removals & misc (£)</label><input type="number" id="b-removals" placeholder="1500" oninput="calcBudget()"></div>
+      <div class="form-row"><label for="b-ftb">First-time buyer?</label><select id="b-ftb" onchange="calcBudget()"><option value="1">Yes - first-time buyer</option><option value="0">No - previous owner</option></select></div>
+      <div class="form-row"><label for="b-deposit">Deposit saved (£)</label><input type="number" id="b-deposit" placeholder="80000" oninput="calcBudget()"></div>
+      <div class="form-row"><label for="b-maxprice">Max property price (£)</label><input type="number" id="b-maxprice" placeholder="540000" oninput="calcBudget()"></div>
+      <div class="form-row"><label for="b-solicitor">Solicitor / conveyancing (£)</label><input type="number" id="b-solicitor" placeholder="2500" oninput="calcBudget()"></div>
+      <div class="form-row"><label for="b-survey">Survey budget (£)</label><input type="number" id="b-survey" placeholder="700" oninput="calcBudget()"></div>
+      <div class="form-row"><label for="b-removals">Removals & misc (£)</label><input type="number" id="b-removals" placeholder="1500" oninput="calcBudget()"></div>
       <div class="form-row"><label>Priority school area <span style="font-weight:400;color:var(--text3)">(optional label)</span></label><input type="text" id="b-school-area" placeholder="e.g. Tudor Grange Academy catchment"></div>
       <button class="btn btn-primary" onclick="saveBudget()">Save Budget</button>
     </div>
@@ -332,7 +332,7 @@ textarea{resize:vertical;min-height:70px}
       <div class="card" style="margin-bottom:1rem">
         <div class="card-title">SDLT Quick Calculator</div>
         <div class="alert alert-info" id="sdlt-rule-notice">April 2025: FTB gets 0% up to £300k · 5% on £300k-£500k · standard above £500k</div>
-        <div class="form-row"><label>Property price (£)</label><input type="number" id="sdlt-price" placeholder="480000" oninput="calcSDLT()"></div>
+        <div class="form-row"><label for="sdlt-price">Property price (£)</label><input type="number" id="sdlt-price" placeholder="480000" oninput="calcSDLT()"></div>
         <div id="sdlt-result"></div>
       </div>
       <div class="card"><div class="card-title">Total Cost Summary</div><div id="budget-summary"><div class="empty-state"><p>Enter budget details to see totals</p></div></div></div>
@@ -438,15 +438,15 @@ textarea{resize:vertical;min-height:70px}
   </div>
   <div id="ptab-details">
     <div class="form-row-2">
-      <div class="form-row" style="margin-bottom:0"><label>Address</label><input type="text" id="p-address" placeholder="Full address"></div>
-      <div class="form-row" style="margin-bottom:0"><label>Asking price (£)</label><input type="number" id="p-price" oninput="updatePropSDLT()"></div>
+      <div class="form-row" style="margin-bottom:0"><label for="p-address">Address</label><input type="text" id="p-address" placeholder="Full address"></div>
+      <div class="form-row" style="margin-bottom:0"><label for="p-price">Asking price (£)</label><input type="number" id="p-price" oninput="updatePropSDLT()"></div>
     </div>
     <div class="form-row-2" style="margin-top:1rem">
-      <div class="form-row" style="margin-bottom:0"><label>Postcode</label><input type="text" id="p-postcode" placeholder="e.g. B90 2QS" style="text-transform:uppercase"></div>
-      <div class="form-row" style="margin-bottom:0"><label>Bedrooms</label><input type="number" id="p-beds"></div>
+      <div class="form-row" style="margin-bottom:0"><label for="p-postcode">Postcode</label><input type="text" id="p-postcode" placeholder="e.g. B90 2QS" style="text-transform:uppercase"></div>
+      <div class="form-row" style="margin-bottom:0"><label for="p-beds">Bedrooms</label><input type="number" id="p-beds"></div>
     </div>
-    <div class="form-row" style="margin-top:1rem"><label>Listing URL</label><input type="url" id="p-url"></div>
-    <div class="form-row"><label>Status</label>
+    <div class="form-row" style="margin-top:1rem"><label for="p-url">Listing URL</label><input type="url" id="p-url"></div>
+    <div class="form-row"><label for="p-status">Status</label>
       <select id="p-status">
         <option value="watching">Watching</option><option value="viewing-booked">Viewing Booked</option>
         <option value="viewed">Viewed</option><option value="offer-pending">Offer Pending</option>
@@ -470,15 +470,15 @@ textarea{resize:vertical;min-height:70px}
     </div>
   </div>
   <div id="ptab-offer" style="display:none">
-    <div class="form-row"><label>Planned offer (£)</label><input type="number" id="p-offer"></div>
-    <div class="form-row"><label>Max walk-away price (£)</label><input type="number" id="p-maxoffer"></div>
-    <div class="form-row"><label>Chain status</label>
+    <div class="form-row"><label for="p-offer">Planned offer (£)</label><input type="number" id="p-offer"></div>
+    <div class="form-row"><label for="p-maxoffer">Max walk-away price (£)</label><input type="number" id="p-maxoffer"></div>
+    <div class="form-row"><label for="p-chain">Chain status</label>
       <select id="p-chain"><option value="unknown">Unknown</option><option value="chain-free">Seller chain-free</option><option value="short">Short chain (1 below)</option><option value="long">Long chain (2+)</option></select>
     </div>
     <div class="form-row"><label>Offer rationale / negotiation notes</label><textarea id="p-offer-notes" placeholder="Chain-free FTB leverage, SDLT cliff analysis, comparable sales…"></textarea></div>
   </div>
   <div id="ptab-notes" style="display:none">
-    <div class="form-row"><label>Viewing date</label><input type="text" id="p-viewing-date" placeholder="e.g. Saturday 12 April 2026"></div>
+    <div class="form-row"><label for="p-viewing-date">Viewing date</label><input type="text" id="p-viewing-date" placeholder="e.g. Saturday 12 April 2026"></div>
     <div class="form-row"><label>First impressions</label><textarea id="p-note-impression" placeholder="Kerb appeal, condition, neighbourhood feel…"></textarea></div>
     <div class="form-row"><label>Damp / structural concerns</label><textarea id="p-note-damp" placeholder="Musty smell, peeling wallpaper, cracks, roof tiles…"></textarea></div>
     <div class="form-row"><label>Garden, parking, broadband</label><textarea id="p-note-ext" placeholder="Garden aspect, size, parking, Ofcom speed…"></textarea></div>
@@ -496,16 +496,16 @@ textarea{resize:vertical;min-height:70px}
 <div class="modal-overlay" id="settings-modal">
 <div class="modal">
   <div class="modal-title">Settings</div>
-  <div class="form-row"><label>Your name / search label</label><input type="text" id="s-name" placeholder="e.g. Sahir - Solihull Search 2026"></div>
-  <div class="form-row"><label>Target postcode area</label><input type="text" id="s-area" placeholder="e.g. B90, B91"></div>
+  <div class="form-row"><label for="s-name">Your name / search label</label><input type="text" id="s-name" placeholder="e.g. Sahir - Solihull Search 2026"></div>
+  <div class="form-row"><label for="s-area">Target postcode area</label><input type="text" id="s-area" placeholder="e.g. B90, B91"></div>
   <div class="form-row"><label>Priority school name <span style="font-weight:400;color:var(--text3)">(appears in scoring labels)</span></label><input type="text" id="s-school" placeholder="e.g. Tudor Grange Academy"></div>
-  <div class="form-row"><label>School search radius</label>
+  <div class="form-row"><label for="s-school-radius">School search radius</label>
     <select id="s-school-radius"><option value="2">2 miles (recommended)</option><option value="1">1 mile</option><option value="3">3 miles</option></select>
   </div>
-  <div class="form-row"><label>Train station search radius</label>
+  <div class="form-row"><label for="s-train-radius">Train station search radius</label>
     <select id="s-train-radius"><option value="1.5">1.5 miles (recommended)</option><option value="1">1 mile</option><option value="2">2 miles</option></select>
   </div>
-  <div class="form-row"><label>Bus stop search radius</label>
+  <div class="form-row"><label for="s-bus-radius">Bus stop search radius</label>
     <select id="s-bus-radius"><option value="0.5">0.5 miles (recommended)</option><option value="0.3">0.3 miles</option><option value="0.75">0.75 miles</option></select>
   </div>
   <div class="modal-footer">
